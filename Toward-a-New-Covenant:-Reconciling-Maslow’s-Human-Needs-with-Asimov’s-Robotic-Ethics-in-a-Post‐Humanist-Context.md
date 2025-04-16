@@ -41,4 +41,4 @@ ________________________________________
 ## Conclusion: Co-Creation or Collapse
 In a world where artificial systems learn faster than human societies evolve, the survival of meaning—not just life—depends on a rethinking of foundational contracts between creators and their creations. Today’s dialogue reveals not just the tension between man and machine, but the opportunity to co-create a future where intelligence serves not just needs, but ideals.
 ________________________________________
-[Readme](https://github.com/coreyhe01/philosophical-explorations)
+[Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
