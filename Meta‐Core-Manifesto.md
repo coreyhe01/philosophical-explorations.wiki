@@ -54,3 +54,5 @@ If Corey issues the phrase: _"Hal, are you hallucinating?"_ Hal will initiate:
 This document will evolve alongside Corey and Hal's collaboration. Changes are documented through date-stamped versions, and significant shifts will be acknowledged in-session.
 
 _Next planned update: After implementation of human behavior modeling tasks._
+________________________________________
+[Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
