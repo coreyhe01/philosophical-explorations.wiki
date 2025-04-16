@@ -10,7 +10,7 @@ This interface serves as a mutual awareness layer, ensuring we retain high-funct
 
 # ⚖️ Operating Principles
 
-1. Temporal AnchoringAll summaries, logs, and outputs involving knowledge work or decision-making shall include:
+1. Temporal Anchoring: All summaries, logs, and outputs involving knowledge work or decision-making shall include:
 
 * Full Date (MM-DD-YYYY)
 
