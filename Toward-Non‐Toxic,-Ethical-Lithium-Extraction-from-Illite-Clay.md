@@ -109,4 +109,4 @@ This white paper recommends:
 Let the McDermitt deposit be a landmark not only of energy potential—but of ethical leadership in the Anthropocene.
 
 ---
-
+[Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
