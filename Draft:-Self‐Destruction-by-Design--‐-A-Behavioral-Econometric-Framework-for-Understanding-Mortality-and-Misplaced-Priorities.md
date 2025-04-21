@@ -10,6 +10,8 @@
 
 This paper applies a behavioral econometric lens to understand the leading causes of gun-related deaths in the United States. The model draws from verified public data sources (CDC, NIH, ATF, DOJ, FBI) and focuses on the highest R² variables correlated with firearm mortality at the state level.
 
+While this model evaluates data across all 50 U.S. states, it incorporates both localized (state-level) variables and nationwide systems-level metrics. The intention is not to evaluate individual state performance in isolation, but to understand how variations in behavior, law, and federal policy intersect to drive differences in mortality outcomes.
+
 **Key Model Result**:  
 > **Adjusted R² = 0.79**  
 > The model explains ~79% of the variation in firearm deaths across U.S. states.
