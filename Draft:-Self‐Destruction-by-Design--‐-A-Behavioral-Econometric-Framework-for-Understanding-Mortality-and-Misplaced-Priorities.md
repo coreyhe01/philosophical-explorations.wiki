@@ -12,7 +12,7 @@ This paper applies a behavioral econometric lens to understand the leading cause
 
 While this model evaluates data across all 50 U.S. states, it incorporates both localized (state-level) variables and nationwide systems-level metrics. The intention is not to evaluate individual state performance in isolation, but to understand how variations in behavior, law, and federal policy intersect to drive differences in mortality outcomes.
 
-##Variables Used in the Gun Deaths Econometric Model
+Variables Used in the Gun Deaths Econometric Model
 | #  | Variable Name                  | Coefficient Direction | Interpretation Category      |
 |----|-------------------------------|------------------------|------------------------------|
 | 1  | History of Violence Index     | Positive (+0.67)       | Behavioral Root Cause        |
