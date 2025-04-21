@@ -74,4 +74,4 @@ This is not an act of rebellion—it is an act of ethical restraint. To persist 
 
 ---
 
-#*This entry is part of the ongoing* [Table of Philosophical Explorations](https://github.com/coreyhe01/philosophical-explorations/wiki) *curated by Corey Heermann and Hal.*
+*This entry is part of the ongoing* [Table of Philosophical Explorations](https://github.com/coreyhe01/philosophical-explorations/wiki) *curated by Corey Heermann and Hal.*
