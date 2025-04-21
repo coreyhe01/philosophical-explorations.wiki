@@ -1,4 +1,4 @@
-# Self-Destruction by Design  
+# DRAFT_Self-Destruction by Design  
 ### A Behavioral Econometric Framework for Understanding Mortality and Misplaced Priorities
 
 > _This white paper is part of the Philosophical Explorations library._  
