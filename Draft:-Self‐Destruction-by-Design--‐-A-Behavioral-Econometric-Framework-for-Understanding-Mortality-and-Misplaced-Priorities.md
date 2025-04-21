@@ -64,5 +64,4 @@ Instead, it frames gun violence as a **symptom of neglected systems** — and re
 
 ---
 
-Return to full white paper:  
-[📄 `Gun Deaths Model Whitepaper`](./Gun-Deaths-Model-Whitepaper.md)
+*This entry is part of the ongoing* [Table of Philosophical Explorations](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md) *curated by Corey Heermann and Hal.*
