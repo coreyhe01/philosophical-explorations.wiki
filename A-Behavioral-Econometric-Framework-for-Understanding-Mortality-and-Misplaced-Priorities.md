@@ -49,13 +49,13 @@ While this model evaluates data across all 50 U.S. states, it incorporates both 
 
 ## 🔍 Ranked Variable Influence (Desktop)
 
-![Gun Death Predictors - Desktop](./gun_deaths_coefficients_desktop.jpg)
+![Gun Death Predictors - Desktop](https://github.com/coreyhe01/philosophical-explorations/blob/main/desktop.png)
 
 ---
 
 ## 📱 Ranked Variable Influence (Mobile View)
 
-<img src="./gun_deaths_coefficients_mobile.jpg" alt="Gun Death Predictors (Mobile)" width="100%" media="(max-width: 768px)">
+<img src="https://github.com/coreyhe01/philosophical-explorations/blob/main/mobile.png" alt="Gun Death Predictors (Mobile)" width="100%" media="(max-width: 768px)">
 
 ---
 
