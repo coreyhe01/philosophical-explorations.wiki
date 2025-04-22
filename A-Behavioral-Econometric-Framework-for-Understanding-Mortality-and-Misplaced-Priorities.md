@@ -84,4 +84,4 @@ We argue for a recalibration of societal focus: from headline-driven narratives 
 
 ---
 
-_This entry is part of the ongoing_ [**Table of Philosophical Explorations**](https://github.com/coreyhe01/
+_This entry is part of the ongoing_ [Table of Philosophical Explorations](https://github.com/coreyhe01/
