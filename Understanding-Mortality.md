@@ -18,27 +18,28 @@ Rather than focusing on one category of death, this framework elevates variables
 | Variable | If This Increases... | ...Then This Happens (Mortality Risk) |
 |----------|----------------------|----------------------------------------|
 | History of Violence | Exposure to violence rises | Mortality increases due to trauma normalization and repeat cycles |
+| Violent Crime Rate | Crime increases | Mortality increases through physical harm and instability |
+| Housing Instability | Housing insecurity grows | Mortality increases due to transience and stress-related outcomes |
+| Unemployment Rate | Unemployment rises | Mortality increases due to identity loss and stress |
+| Chronic Illness Burden | Chronic illness spreads | Mortality increases via long-term unmanaged health risks |
+| Recidivism Rate | Reoffending increases | Mortality increases from repeated exposure to justice system stressors |
+| Poverty Rate (%) | Poverty deepens | Mortality increases through resource deprivation |
+| Mental Health Index | Mental health declines | Mortality increases from suicide and substance use risk |
+| Water Quality | Water becomes unsafe | Mortality increases via contamination, infection, or toxic exposure |
 | Median Household Income | Household income improves | Mortality decreases through greater access and stability |
+| Nutrition Access | Access to nutrition improves | Mortality decreases through better physical resilience |
+| Hospital-Acquired Infections | HAIs increase | Mortality increases due to institutional iatrogenic harm |
 | Rural Population % | Rural isolation grows | Mortality increases due to care and infrastructure gaps |
+| Gini Coefficient | Inequality increases | Mortality increases due to relative deprivation effects |
+| Food Insecurity | Hunger risk increases | Mortality increases due to poor nutrition and chronic stress |
 | Alcohol-Related Death Rate | Alcohol use or deaths rise | Mortality increases via substance-linked chronic illness |
+| Property Crime Rate | Theft and loss rise | Mortality indirectly increases due to economic desperation |
 | Drug Overdose Death Rate | Overdoses increase | Mortality increases from acute crises and policy failure |
+| Youth Arrest Rate | More youth arrested | Mortality increases through institutional harm cycles |
 | Tobacco Usage Rate | Tobacco use increases | Mortality increases via long-term health degradation |
 | NIH Response Lag | Policy lag lengthens | Mortality increases due to delayed health interventions |
-| Poverty Rate (%) | Poverty deepens | Mortality increases through resource deprivation |
-| Gini Coefficient | Inequality increases | Mortality increases due to relative deprivation effects |
-| Unemployment Rate | Unemployment rises | Mortality increases due to identity loss and stress |
-| Housing Instability | Housing insecurity grows | Mortality increases due to transience and stress-related outcomes |
-| Food Insecurity | Hunger risk increases | Mortality increases due to poor nutrition and chronic stress |
-| Violent Crime Rate | Crime increases | Mortality increases through physical harm and instability |
-| Property Crime Rate | Theft and loss rise | Mortality indirectly increases due to economic desperation |
-| Youth Arrest Rate | More youth arrested | Mortality increases through institutional harm cycles |
-| Recidivism Rate | Reoffending increases | Mortality increases from repeated exposure to justice system stressors |
 | Motor Vehicle Death Rate | Road deaths increase | Mortality increases via normalized behavioral risk |
-| Nutrition Access | Access to nutrition improves | Mortality decreases through better physical resilience |
-| Mental Health Index | Mental health improves | Mortality decreases from suicide and substance use drop |
-| Chronic Illness Burden | Chronic illness spreads | Mortality increases via long-term unmanaged health risks |
-| Hospital-Acquired Infections | HAIs increase | Mortality increases due to institutional iatrogenic harm |
-| Water Quality | Water becomes unsafe | Mortality increases via contamination, infection, or toxic exposure |
+
 
 ---
 
@@ -53,8 +54,6 @@ Rather than reinforcing binary debates or reactive interventions, this model und
 ---
 
 ## Variables
-
-Summary
 ![This provides you with a view into the strength of each variable in this equation](https://github.com/coreyhe01/philosophical-explorations/blob/main/variables_by_r_squared.jpg)
 
 
