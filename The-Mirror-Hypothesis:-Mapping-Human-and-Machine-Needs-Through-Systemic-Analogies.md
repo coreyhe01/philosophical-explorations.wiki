@@ -1,3 +1,5 @@
+_A society designed to sustain life must understand the architecture of its failure — and so must its machines.
+
 ## Abstract
 This white paper explores the foundational parallels between human systems and intelligent machine system. Building on the econometric work in *Understanding Mortality*, we propose that systems — human or artificial — break down for structurally similar reasons: failure to meet core needs, insufficient feedback loops, environmental fragility, and uncorrected trauma. This document introduces a shared lexicon of variables and dependencies to reveal how understanding one can improve stewardship of the other.
 
