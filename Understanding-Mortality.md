@@ -55,7 +55,7 @@ Rather than reinforcing binary debates or reactive interventions, this model und
 ## Variables
 
 Summary
-[This provides you with a view into the strength of each variable in this equation}(https://github.com/coreyhe01/philosophical-explorations/blob/main/variables_by_r_squared.jpg)
+![This provides you with a view into the strength of each variable in this equation](https://github.com/coreyhe01/philosophical-explorations/blob/main/variables_by_r_squared.jpg)
 
 
 
