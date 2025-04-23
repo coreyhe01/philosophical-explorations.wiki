@@ -12,7 +12,6 @@ This paper applies a behavioral econometric lens to understand the leading syste
 Rather than focusing on one category of death, this framework elevates variables with the highest R² values — including history of violence (+0.67), violent crime (+0.62), housing instability (+0.61), chronic illness burden (+0.53), and unemployment (–0.57) — as top predictors of systemic mortality. These factors, alongside chronic disease, suicide, substance abuse, hospital-acquired infections, and environmental harm, are treated as interconnected expressions of neglect, inequality, and policy failure. The model is designed to support public accountability, upstream intervention design, and de-polarized strategic prioritization.
 
 ---
-
 ## If You Change This, Then That
 
 | Variable | If This Increases... | ...Then This Happens (Mortality Risk) |
@@ -25,7 +24,7 @@ Rather than focusing on one category of death, this framework elevates variables
 | Recidivism Rate | Reoffending increases | Mortality increases from repeated exposure to justice system stressors |
 | Poverty Rate (%) | Poverty deepens | Mortality increases through resource deprivation |
 | Mental Health Index | Mental health declines | Mortality increases from suicide and substance use risk |
-| Water Quality | Water becomes unsafe | Mortality increases via contamination, infection, or toxic exposure |
+| Water Quality | Water quality improves | Mortality decreases through less contamination, infection, or toxic exposure |
 | Median Household Income | Household income improves | Mortality decreases through greater access and stability |
 | Nutrition Access | Access to nutrition improves | Mortality decreases through better physical resilience |
 | Hospital-Acquired Infections | HAIs increase | Mortality increases due to institutional iatrogenic harm |
@@ -39,7 +38,6 @@ Rather than focusing on one category of death, this framework elevates variables
 | Tobacco Usage Rate | Tobacco use increases | Mortality increases via long-term health degradation |
 | NIH Response Lag | Policy lag lengthens | Mortality increases due to delayed health interventions |
 | Motor Vehicle Death Rate | Road deaths increase | Mortality increases via normalized behavioral risk |
-
 
 ---
 
