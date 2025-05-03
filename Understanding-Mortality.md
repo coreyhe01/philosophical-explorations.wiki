@@ -65,7 +65,7 @@ Below we quantify the risks for each variable; what follows translates it into p
 
 ↑ Emotional Support → Mortality decreases due to increased resilience and purpose.
 
-↓ Firearm-Related Deaths → Mortality decreases through education, healthcare & other relief of drivers that cause duress, while raising ethics for owners without punitive laws that only law abiding citizens follow, criminals do not. While firearm-related deaths include homicides and accidents, the majority are suicides—closely associated with underlying mental health conditions.
+↓ Firearm-Related Deaths → Mortality decreases through education. While firearm-related deaths include homicides and accidents, the majority are suicides—closely associated with underlying mental health conditions.
 
 ↓ Hospital-Acquired Infections → Mortality decreases with improved care protocols.
 
