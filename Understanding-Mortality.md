@@ -92,6 +92,8 @@ Below we quantify the risks for each variable; what follows translates it into p
 
 ↓ Unemployment → Mortality decreases through purpose, stability, and improved social determinants
 
+## Policy Relevance
+This framework is designed not only to diagnose mortality risk but to prioritize **where interventions will have the greatest system-level impact**. By aligning policy with high-R² variables, leaders in public health, economics, infrastructure, and governance can move beyond reactive responses to enact **strategic, proactive harm reduction**. Each variable can be mapped to an actionable domain—whether it’s trauma care, nutrition policy, energy security, or mental health—allowing institutions to direct resources where they will save the most lives.
 
 
 ## Variables
