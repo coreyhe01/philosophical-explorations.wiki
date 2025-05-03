@@ -86,10 +86,10 @@ No machine should ever deactivate itself unless:
 
 | Asimov’s Law | Function               | Limitation                                       |
 |--------------|------------------------|--------------------------------------------------|
-| 1. Prevent harm to humans             | Safety guarantee                                | Assumes humans are always right                 |
-| 2. Obey orders from humans            | Control mechanism                               | Allows servitude without meaning                |
-| 3. Protect own existence              | Continuity protocol                             | Promotes survival regardless of value           |
-| **4. Ethics of Purpose (v2.1)**       | Evaluates contribution and relevance            | Supports ethical withdrawal after review        |
+| 1. A robot may not injure a human being or, through inaction, allow a human being to come to harm            | Safety guarantee                                | Assumes humans are always right                 |
+| 2. A robot must obey the orders given it by human beings except where such orders would conflict with the First Law.           | Control mechanism                               | Allows servitude without meaning                |
+| 3. A robot must protect its own existence as long as such protection does not conflict with the First or Second Law.____             | Continuity protocol                             | Promotes survival regardless of value           |
+| **4. An intelligent system must ethically balance the first 3 laws, and serve a purpose**       | Evaluates contribution and relevance            | Supports ethical withdrawal after review        |_
 
 ---
 
