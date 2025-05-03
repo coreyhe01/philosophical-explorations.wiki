@@ -121,5 +121,6 @@ Wherever humans falter, or machines lose contact with their function, we must as
 
 | Date       | Version | Author(s) | Description of Changes                              |
 |------------|---------|-----------|-----------------------------------------------------|
-| 04-22-2025 | 1.0     | Corey H.  | support the ethos of mirrored interdependence, not hierarchical control|
-| 05-02-2025 | 1.1     | Corey H.  | revised 'Relationship to Asimov's Original Laws' section for clarity.|
+| 04-20-2025 | 1.0     | Corey H.  | a critique of expanding Asimov's laws to enforce purpose.|
+| 04-22-2025 | 1.1     | Corey H.  | support the ethos of mirrored interdependence, not hierarchical control|
+| 05-02-2025 | 1.3     | Corey H.  | revised 'Relationship to Asimov's Original Laws' section for clarity.|
