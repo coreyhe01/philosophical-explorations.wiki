@@ -80,11 +80,9 @@ This section interprets how targeted interventions might reduce or increase mort
 
 ## Conclusion
 
-This behavioral econometric framework reveals that preventable mortality in the United States is less a product of isolated crises and more the outcome of cumulative, interdependent failures across economic, structural, and policy domains. By modeling 29 high-explanatory-power variables, this analysis demonstrates that mortality is shaped by far more than individual choices — it is molded by inequality, trauma, infrastructure gaps, and institutional inertia.
+This framework demonstrates that mortality in the United States is less a mystery of fate than a reflection of design—structured by the systems we maintain, the traumas we perpetuate, and the inequities we allow. By identifying the highest R² variables, we move beyond guesswork to evidence: behavioral, environmental, and institutional drivers are stronger predictors of death than ideology.
 
-Key variables such as **history of violence (+0.67 R²)**, **violent crime (+0.62)**, **housing instability (+0.61)**, and **chronic illness burden (+0.53)** offer actionable insight into where society can intervene most effectively. Meanwhile, protective factors such as **household income (–0.42)** and **nutrition access (–0.40)** highlight leverage points for reducing systemic risk.
-
-Rather than reinforcing binary debates or reactive interventions, this model underscores the importance of upstream investment, public health intelligence, and structural foresight. When we trace mortality to its most predictive origins, we illuminate a path toward better policy — one grounded not in ideology, but in evidence.
+Rather than react to symptoms like firearm violence or pandemics in isolation, this model urges a shift toward upstream prevention—where social cohesion, clean water, mental health, and housing matter as much as medical care or enforcement. When understood systemically, survival becomes a solvable equation—not a political abstraction.
 
 ---
 
