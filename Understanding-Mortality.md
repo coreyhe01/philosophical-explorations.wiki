@@ -134,8 +134,8 @@ This provides you with a view into the strength of each variable in this equatio
 
 While the model includes 29 variables, not all are fully independent in concept. Below is a breakdown of uniqueness and thematic overlap across the dataset.
 
-### 🔄 Variable Distinctiveness & Clusters
-Where overlapping causal pathways suggest the same root, these variables are interpreted as part of a broader mortality system:
+### 🔄 Variable Clusters & Distinctive Drivers
+Exploring which variables are independent, and which share explanatory pathways. Where overlapping causal pathways suggest the same root, these variables are interpreted as part of a broader mortality system:
 
 * While firearm-related deaths include homicides and accidents, the majority are suicides—closely associated with underlying mental health conditions.
 * Nutrition, water access, and water quality collectively represent a biological foundation of survival. This model separates them to highlight different failure modes: economic, infrastructural, and toxicological.
@@ -183,7 +183,7 @@ In future versions, consider thematic clustering or PCA-based reduction to impro
 | 04-22-2025 | 1.1     | Corey H.  | updated variables and most content|
 | 04-23-2025 | 1.2     | Corey H.  | updated variables and most content, again|
 | 05-02-2025 | 1.3     | Corey H.  | revised approach to document|
-| 05-03-2025 | 1.3     | Corey H.  | revision complete|
+| 05-03-2025 | 1.4     | Corey H.  | revision complete|
 
 
 
