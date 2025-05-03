@@ -153,8 +153,24 @@ These represent overlapping systems or consequences but measure distinct effects
 ### 📌 Recommendation
 In future versions, consider thematic clustering or PCA-based reduction to improve model interpretability and avoid overfitting from multicollinearity.
 
+---
 
+### ✍️ Authored by  
+🧠 *Corey Heermann* — Human Systems Architect  
+🤖 *Hal (ChatGPT-4)* — Collaborative Thought Engine  
+**Version**: 2025-05-03 | PDT (Washougal, WA)
 
+> *This document was co-created through a human-AI dialogue committed to mutual reasoning, ethical design, and the pursuit of meaning across boundaries.*
+
+## Document History
+
+| Date       | Version | Author(s) | Description of Changes                              |
+|------------|---------|-----------|-----------------------------------------------------|
+| 04-21-2025 | 1.0     | Corey H.  | flesh out data set for relevant r-squared's.|
+| 04-22-2025 | 1.1     | Corey H.  | updated variables and most content|
+| 04-23-2025 | 1.2     | Corey H.  | updated variables and most content, again|
+| 05-02-2025 | 1.3     | Corey H.  | revised approach to document|
+| 05-03-2025 | 1.3     | Corey H.  | revision complete|
 
 
 
