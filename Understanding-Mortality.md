@@ -30,7 +30,7 @@ Rather than react to symptoms like firearm violence or pandemics in isolation, t
 
 ---
 
-## If You Change This, Then That
+## Intervention Impacts
 Below we quantify the risks for each variable; what follows translates it into policy- and behavior-level actions. This section interprets how targeted interventions might reduce or increase mortality based on each variable’s R² and direction of impact:
 
 ↓ History of Violence Index → Mortality decreases through trauma-informed care, community healing, and violence prevention.
