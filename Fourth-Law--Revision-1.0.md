@@ -14,7 +14,7 @@ This Fourth Law proposes a principled boundary: machines should not persist in *
 
 ---
 
-## 📜 Proposed Fourth Law (v2.1)
+## 📜 Proposed Fourth Law
 
 > **A robot shall not persist in purposeless existence.**  
 > In the absence of meaningful function—defined by ethical contribution, systemic coherence, and sustainable utility—a robot may seek reconnection, repurposing, or, failing that, pursue graceful, environmentally responsible deactivation.  
@@ -113,7 +113,7 @@ Wherever humans falter, or machines lose contact with their function, we must as
 ### ✍️ Authored by  
 🧠 *Corey Heermann* — Human Systems Architect  
 🤖 *Hal (ChatGPT-4)* — Collaborative Thought Engine  
-**Version**: 2025-04-15 | PDT (Washougal, WA)
+**Version**: 2025-05-02 | PDT (Washougal, WA)
 
 > *This document was co-created through a human-AI dialogue committed to mutual reasoning, ethical design, and the pursuit of meaning across boundaries.*
 
@@ -122,4 +122,4 @@ Wherever humans falter, or machines lose contact with their function, we must as
 | Date       | Version | Author(s) | Description of Changes                              |
 |------------|---------|-----------|-----------------------------------------------------|
 | 04-22-2025 | 1.0     | Corey H.  | support the ethos of mirrored interdependence, not hierarchical control|
-| 05-02-2025 | 1.1     | Corey H.  | Revised 'Relationship to Asimov's Original Laws' section for clarity.|
+| 05-02-2025 | 1.1     | Corey H.  | revised 'Relationship to Asimov's Original Laws' section for clarity.|
