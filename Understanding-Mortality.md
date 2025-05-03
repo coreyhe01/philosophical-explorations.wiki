@@ -87,7 +87,7 @@ Rather than react to symptoms like firearm violence or pandemics in isolation, t
 ---
 
 ## Variables
-![This provides you with a view into the strength of each variable in this equation](https://github.com/coreyhe01/philosophical-explorations/blob/main/variables_by_r_squared.jpg)
+![This provides you with a view into the strength of each variable in this equation](https://github.com/coreyhe01/philosophical-explorations/blob/main/variables-by-r-squared.jpg)
 
 
 
