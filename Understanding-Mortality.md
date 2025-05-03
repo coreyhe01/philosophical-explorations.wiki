@@ -13,7 +13,14 @@ By focusing on the variables with the greatest predictive power, public health s
 
 The model is designed to support public accountability, upstream intervention design, and de-polarized strategic prioritization.
 
----
+
+Methodology Note:
+This visualization ranks 29 variables by their R² value, which represents how much of the variation in mortality each variable explains independently in a multivariate model.
+Positive R² values (+) indicate that as the variable increases, mortality increases.
+Negative R² values (–) suggest that increases in the variable correspond with lower mortality.
+Data sources include the CDC, NIH, EPA, FBI, HUD, USDA, WHO, and other publicly available, peer-reviewed datasets.
+Variables are selected based on conceptual distinctiveness, empirical strength, and societal relevance.
+
 ## If You Change This, Then That
 This section interprets how targeted interventions might reduce or increase mortality based on each variable’s R² and direction of impact:
 
