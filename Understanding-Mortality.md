@@ -7,43 +7,80 @@
 
 ## Overview - WIP
 
-This paper applies a behavioral econometric lens to understand the leading systemic drivers of preventable mortality in the United States. The model draws from verified public data sources (CDC, NIH, Census, HUD, USDA, EPA, DOJ, BJS, and more) and incorporates a wide range of variables that span behavioral, structural, economic, and public health domains. These variables represent the highest explanatory value (as measured by R²) for predicting population-level harm.
+This paper applies an econometric lens to examine the leading causes of mortality in the United States. Drawing from national-level datasets—including those from the CDC, NIH, EPA, HUD, DOJ, and others—we present a holistic framework based on the highest R² variables available across structural, behavioral, environmental, and institutional domains. 
 
-Rather than focusing on one category of death, this framework elevates variables with the highest R² values — including history of violence (+0.67), violent crime (+0.62), housing instability (+0.61), chronic illness burden (+0.53), and unemployment (–0.57) — as top predictors of systemic mortality. These factors, alongside chronic disease, suicide, substance abuse, hospital-acquired infections, and environmental harm, are treated as interconnected expressions of neglect, inequality, and policy failure. The model is designed to support public accountability, upstream intervention design, and de-polarized strategic prioritization.
+By focusing on the variables with the greatest predictive power, public health strategy can move upstream—from treating symptoms to altering structural, behavioral, and institutional conditions that drive mortality.
+
+The model is designed to support public accountability, upstream intervention design, and de-polarized strategic prioritization.
 
 ---
 ## If You Change This, Then That
+This section interprets how targeted interventions might reduce or increase mortality based on each variable’s R² and direction of impact:
 
-| Variable | If This Increases... | ...Then This Happens (Mortality Risk) |
-|----------|----------------------|----------------------------------------|
-| History of Violence | Exposure to violence rises | Mortality increases due to trauma normalization and repeat cycles |
-| Violent Crime Rate | Crime increases | Mortality increases through physical harm and instability |
-| Housing Instability | Housing insecurity grows | Mortality increases due to transience and stress-related outcomes |
-| Unemployment Rate | Unemployment rises | Mortality increases due to identity loss and stress |
-| Chronic Illness Burden | Chronic illness spreads | Mortality increases via long-term unmanaged health risks |
-| Recidivism Rate | Reoffending increases | Mortality increases from repeated exposure to justice system stressors |
-| Poverty Rate (%) | Poverty deepens | Mortality increases through resource deprivation |
-| Mental Health Index | Mental health declines | Mortality increases from suicide and substance use risk |
-| Water Quality | Water quality improves | Mortality decreases through less contamination, infection, or toxic exposure |
-| Median Household Income | Household income improves | Mortality decreases through greater access and stability |
-| Nutrition Access | Access to nutrition improves | Mortality decreases through better physical resilience |
-| Hospital-Acquired Infections | HAIs increase | Mortality increases due to institutional iatrogenic harm |
-| Rural Population % | Rural isolation grows | Mortality increases due to care and infrastructure gaps |
-| Gini Coefficient | Inequality increases | Mortality increases due to relative deprivation effects |
-| Food Insecurity | Hunger risk increases | Mortality increases due to poor nutrition and chronic stress |
-| Alcohol-Related Death Rate | Alcohol use or deaths rise | Mortality increases via substance-linked chronic illness |
-| Property Crime Rate | Theft and loss rise | Mortality indirectly increases due to economic desperation |
-| Drug Overdose Death Rate | Overdoses increase | Mortality increases from acute crises and policy failure |
-| Youth Arrest Rate | More youth arrested | Mortality increases through institutional harm cycles |
-| Tobacco Usage Rate | Tobacco use increases | Mortality increases via long-term health degradation |
-| NIH Response Lag | Policy lag lengthens | Mortality increases due to delayed health interventions |
-| Motor Vehicle Death Rate | Road deaths increase | Mortality increases via normalized behavioral risk |
+↓ History of Violence Index → Mortality decreases through trauma-informed care, community healing, and violence prevention.
+
+↓ Violent Crime Rate → Mortality decreases due to reduced exposure to fatal violence.
+
+↓ Housing Instability → Mortality decreases as housing provides safety and service access.
+
+↓ Heart Disease → Mortality decreases through preventive care, nutrition, and early detection.
+
+↓ Cancer → Mortality decreases with access to screening, early treatment, and risk mitigation.
+
+↓ Chronic Illness Burden → Mortality decreases through management of long-term conditions.
+
+↓ Tobacco Use → Mortality decreases from fewer lifestyle-related chronic diseases.
+
+↓ Recidivism Rate → Mortality decreases when individuals successfully reintegrate and avoid institutional cycling.
+
+↓ Drug Overdose Death Rate → Mortality decreases through treatment access and harm reduction.
+
+↓ Poverty Rate → Mortality decreases as people gain access to life-sustaining resources.
+
+↑ Clean Water Access → Mortality decreases through less contamination, infection, or toxic exposure.
+
+↓ Mental Health Disorders → Mortality decreases with access to early intervention and care.
+
+↑ Water Quality → Mortality decreases by preventing waterborne illness and toxic exposure.
+
+↑ Emotional Support → Mortality decreases due to increased resilience and purpose.
+
+↓ Firearm-Related Deaths → Mortality decreases through reduced access, cultural shifts, or conflict de-escalation.
+
+↓ Hospital-Acquired Infections → Mortality decreases with improved care protocols.
+
+↓ Gini Coefficient → Mortality decreases when inequality is reduced.
+
+↓ Food Insecurity → Mortality decreases through sustained access to nourishment.
+
+↓ Energy Insecurity → Mortality decreases by avoiding cold, heat, or unsafe improvisation.
+
+↓ Alcohol-Related Deaths → Mortality decreases through addiction support and social norm shifts.
+
+↓ COVID-19 Mortality → Mortality decreases through vaccination, public health, and early care.
+
+↓ Property Crime Rate → Mortality decreases in tandem with reduced desperation and risk.
+
+↓ Youth Arrest Rate → Mortality decreases via prevention of early institutional harm.
+
+↓ NIH Response Lag → Mortality decreases through faster institutional mobilization.
+
+↓ Motor Vehicle Death Rate → Mortality decreases through better design, speed limits, and enforcement.
+
+↓ Rural Isolation → Mortality decreases through better access to services and care.
+
+↑ Nutrition Access → Mortality decreases via better immunity, development, and chronic illness prevention.
+
+↑ Median Household Income → Mortality decreases as financial stress and deprivation ease.
+
+↓ Unemployment → Mortality decreases through purpose, stability, and improved social determinants
+
 
 ---
 
 ## Conclusion
 
-This behavioral econometric framework reveals that preventable mortality in the United States is less a product of isolated crises and more the outcome of cumulative, interdependent failures across economic, structural, and policy domains. By modeling 23 high-explanatory-power variables, this analysis demonstrates that mortality is shaped by far more than individual choices — it is molded by inequality, trauma, infrastructure gaps, and institutional inertia.
+This behavioral econometric framework reveals that preventable mortality in the United States is less a product of isolated crises and more the outcome of cumulative, interdependent failures across economic, structural, and policy domains. By modeling 29 high-explanatory-power variables, this analysis demonstrates that mortality is shaped by far more than individual choices — it is molded by inequality, trauma, infrastructure gaps, and institutional inertia.
 
 Key variables such as **history of violence (+0.67 R²)**, **violent crime (+0.62)**, **housing instability (+0.61)**, and **chronic illness burden (+0.53)** offer actionable insight into where society can intervene most effectively. Meanwhile, protective factors such as **household income (–0.42)** and **nutrition access (–0.40)** highlight leverage points for reducing systemic risk.
 
