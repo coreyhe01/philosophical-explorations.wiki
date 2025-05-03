@@ -15,13 +15,11 @@ The model is designed to support public accountability, upstream intervention de
 
 ---
 ## Methodology
-This visualization ranks 29 variables by their R² value, which represents how much of the variation in mortality each variable explains independently in a multivariate model.
-* Positive R² values (+) indicate that as the variable increases, mortality increases.
-* Negative R² values (–) suggest that increases in the variable correspond with lower mortality.
-* In this model, _a negative R² value_ indicates that **as the variable increases, overall mortality decreases**. These variables often represent **protective factors**—for example, higher median income, better nutrition access, or reduced unemployment. While still causal, their directional influence is inverse to traditional risk variables.
-* This means **a decrease in unemployment or an increase in income** has a **beneficial effect**, lowering mortality. The sign helps identify where **supportive policy** rather than restriction may be most effective.
-* Variables are selected based on conceptual distinctiveness, empirical strength, and societal relevance.
-* Data sources include the CDC, NIH, EPA, FBI, HUD, USDA, WHO, and other publicly available, peer-reviewed datasets.
+
+This paper applies a multivariate regression framework across national-level data to isolate the **most explanatory behavioral and structural predictors of mortality**. Each R² value indicates the **proportion of variation in overall mortality explained** by that single variable in the model. A **positive R²** (e.g. +0.67) means the variable *increases mortality risk* as it increases (e.g. violence, substance use). A **negative R²** (e.g. –0.57) means the variable *decreases mortality* as it increases (e.g. income, nutrition access).
+
+All R² estimates are based on national-level sources from institutions including the CDC, NIH, EPA, FBI, Census, WHO, HUD, DOE, and BJS. These figures are intended to inform systemic insight rather than absolute causation and are best interpreted **in relational context with one another**.
+
 
 ---
 
