@@ -82,9 +82,7 @@ Rather than reinforcing binary debates or reactive interventions, this model und
 | Alcohol-Related Death Rate  | Substance-related preventable mortality                  | +0.31 | CDC WONDER                                           | Normalized self-harm overlooked in mental health models |
 | COVID-19 Mortality          | Medical/Physiological                                    | +0.30 | CDC Provisional Death Data, WHO                      | Global and national standardized tracking system with broad adoption |
 | Property Crime Rate         | Desperation, systemic decay                              | +0.29 | FBI UCR                                              | Material insecurity |
-| Drug Overdose Death Rate    | Addiction, despair-related harm                          | +0.28 | CDC WONDER, NIH                                      | Reflects acute crisis and treatment breakdown |
 | Youth Arrest Rate           | Early justice system contact                             | +0.27 | OJJDP                                                | Predictive of future harm |
-| Tobacco Usage Rate          | Lifestyle-related preventable health risks               | +0.14 | CDC BRFSS                                            | Long-term health degradation |
 | NIH Response Lag            | Delayed government response to threats                   | +0.12 | NIH RePORT                                           | Measures institutional agility or delay |
 | Motor Vehicle Death Rate    | Road fatality normalization                              | +0.08 | NHTSA                                                | Behavioral risk baseline |
 | Rural Population %          | Access to services, health infrastructure, and transport-related risk | –0.38 | U.S. Census                                          | Geographic service gaps and isolation risk |
@@ -92,6 +90,33 @@ Rather than reinforcing binary debates or reactive interventions, this model und
 | Median Household Income     | Economic stability, spending power, community wealth     | –0.42 | U.S. Census ACS                                      | Proxy for economic capacity and access to opportunity |
 | Unemployment Rate           | Labor exclusion and instability                          | –0.57 | BLS                                                  | Identity loss and economic dislocation |
 
+## 🧠 Variable Distinctiveness Audit
+
+While the model includes 29 variables, not all are fully independent in concept. Below is a breakdown of uniqueness and thematic overlap across the dataset.
+
+### ✅ Distinct Variables
+These variables represent clearly separate domains of human mortality or social infrastructure:
+
+- **Heart Disease**, **Cancer**, **Chronic Illness Burden** — discrete medical conditions
+- **Firearm-Related Deaths**, **Motor Vehicle Death Rate**, **Hospital-Acquired Infections** — mode-specific mortality
+- **Recidivism Rate**, **Youth Arrest Rate** — distinct justice system lifecycle points
+- **Water Quality**, **Clean Water Access** — infrastructure vs. accessibility
+- **Nutrition Access/Quality**, **Tobacco Use**, **Drug Overdose** — behaviorally unique contributors
+- **Energy Insecurity** — survival infrastructure failure
+- **NIH Response Lag** — institutional responsiveness
+
+### ⚠️ Moderately Correlated Variables
+These represent overlapping systems or consequences but measure distinct effects:
+
+- **Unemployment Rate** ↔ **Median Household Income** — employment opportunity vs. economic level
+- **Poverty Rate** ↔ **Food Insecurity Rate** — deprivation vs. specific impact
+- **Housing Instability** ↔ **Rural Population %** — mobility vs. geographic access
+- **Mental Health Disorders** ↔ **Emotional Support Deficit** — internal outcome vs. social input
+- **History of Violence Index** ↔ **Violent Crime Rate** — behavioral conditioning vs. environmental threat
+
+
+### 📌 Recommendation
+In future versions, consider thematic clustering or PCA-based reduction to improve model interpretability and avoid overfitting from multicollinearity.
 
 
 
