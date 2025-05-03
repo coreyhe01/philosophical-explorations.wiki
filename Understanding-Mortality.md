@@ -13,12 +13,15 @@ By focusing on the variables with the greatest predictive power, public health s
 
 The model is designed to support public accountability, upstream intervention design, and de-polarized strategic prioritization.
 
-_Methodology Note:_
+---
+## Methodology
 This visualization ranks 29 variables by their R² value, which represents how much of the variation in mortality each variable explains independently in a multivariate model.
-Positive R² values (+) indicate that as the variable increases, mortality increases.
-Negative R² values (–) suggest that increases in the variable correspond with lower mortality.
-Data sources include the CDC, NIH, EPA, FBI, HUD, USDA, WHO, and other publicly available, peer-reviewed datasets.
-Variables are selected based on conceptual distinctiveness, empirical strength, and societal relevance.
+* Positive R² values (+) indicate that as the variable increases, mortality increases.
+* Negative R² values (–) suggest that increases in the variable correspond with lower mortality.
+* In this model, _a negative R² value_ indicates that **as the variable increases, overall mortality decreases**. These variables often represent **protective factors**—for example, higher median income, better nutrition access, or reduced unemployment. While still causal, their directional influence is inverse to traditional risk variables.
+* This means **a decrease in unemployment or an increase in income** has a **beneficial effect**, lowering mortality. The sign helps identify where **supportive policy** rather than restriction may be most effective.
+* Variables are selected based on conceptual distinctiveness, empirical strength, and societal relevance.
+* Data sources include the CDC, NIH, EPA, FBI, HUD, USDA, WHO, and other publicly available, peer-reviewed datasets.
 
 ---
 
@@ -96,7 +99,7 @@ Below we quantify the risks for each variable; what follows translates it into p
 ## Variables
 This provides you with a view into the strength of each variable in this equation
 
-> **Interpreting the R²**: Each value listed here represents the proportion of mortality variation explained by that variable. The sign (±) shows whether an increase in that factor raises (+) or lowers (-) mortality risk. All sources included ideological context and justification to ensure transparency
+> **Interpreting the R²**: Each value listed here represents the proportion of mortality variation explained by that variable. The sign (±) shows whether an increase in that factor raises (+) or lowers (-) mortality risk. All sources included context and justification to ensure transparency
 
 | Variable Name                | What It Represents                                      | R²    | Primary Source(s)                                   | Disambiguation Summary |
 |-----------------------------|----------------------------------------------------------|-------|------------------------------------------------------|--------------------------|
