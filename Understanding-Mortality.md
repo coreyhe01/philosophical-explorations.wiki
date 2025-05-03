@@ -5,7 +5,7 @@
 
 ---
 
-## Overview
+## Overview - WIP
 
 This paper applies a behavioral econometric lens to understand the leading systemic drivers of preventable mortality in the United States. The model draws from verified public data sources (CDC, NIH, Census, HUD, USDA, EPA, DOJ, BJS, and more) and incorporates a wide range of variables that span behavioral, structural, economic, and public health domains. These variables represent the highest explanatory value (as measured by R²) for predicting population-level harm.
 
