@@ -13,13 +13,22 @@ By focusing on the variables with the greatest predictive power, public health s
 
 The model is designed to support public accountability, upstream intervention design, and de-polarized strategic prioritization.
 
-
-Methodology Note:
+_Methodology Note:_
 This visualization ranks 29 variables by their R² value, which represents how much of the variation in mortality each variable explains independently in a multivariate model.
 Positive R² values (+) indicate that as the variable increases, mortality increases.
 Negative R² values (–) suggest that increases in the variable correspond with lower mortality.
 Data sources include the CDC, NIH, EPA, FBI, HUD, USDA, WHO, and other publicly available, peer-reviewed datasets.
 Variables are selected based on conceptual distinctiveness, empirical strength, and societal relevance.
+
+---
+
+## Key Findings
+
+This framework demonstrates that mortality in the United States is less a mystery of fate than a reflection of design—structured by the systems we maintain, the traumas we perpetuate, and the inequities we allow. By identifying the highest R² variables, we move beyond guesswork to evidence: behavioral, environmental, and institutional drivers are stronger predictors of death than ideology.
+
+Rather than react to symptoms like firearm violence or pandemics in isolation, this model urges a shift toward upstream prevention—where social cohesion, clean water, mental health, and housing matter as much as medical care or enforcement. When understood systemically, survival becomes a solvable equation—not a political abstraction.
+
+---
 
 ## If You Change This, Then That
 This section interprets how targeted interventions might reduce or increase mortality based on each variable’s R² and direction of impact:
@@ -83,15 +92,6 @@ This section interprets how targeted interventions might reduce or increase mort
 ↓ Unemployment → Mortality decreases through purpose, stability, and improved social determinants
 
 
----
-
-## Conclusion
-
-This framework demonstrates that mortality in the United States is less a mystery of fate than a reflection of design—structured by the systems we maintain, the traumas we perpetuate, and the inequities we allow. By identifying the highest R² variables, we move beyond guesswork to evidence: behavioral, environmental, and institutional drivers are stronger predictors of death than ideology.
-
-Rather than react to symptoms like firearm violence or pandemics in isolation, this model urges a shift toward upstream prevention—where social cohesion, clean water, mental health, and housing matter as much as medical care or enforcement. When understood systemically, survival becomes a solvable equation—not a political abstraction.
-
----
 
 ## Variables
 This provides you with a view into the strength of each variable in this equation
