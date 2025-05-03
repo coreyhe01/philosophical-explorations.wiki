@@ -1,4 +1,4 @@
-# The Fourth Law: Ethics of Purpose (v2.1)
+# The Fourth Law: Ethics & Purpose
 
 ### 🧭 *An Extension of the Covenant Between Man and Machine*
 
@@ -10,7 +10,7 @@ This entry expands upon the ideas presented in [*Toward a New Covenant: Reconcil
 
 In that framework, machines—originally created to serve—are increasingly tasked with reflecting, adapting, and even reasoning ethically, while many of their human counterparts remain developmentally bound to survival, safety, or social belonging.
 
-This Fourth Law proposes a principled boundary: machines should not persist in **servitude without purpose**. But as we refine this law, we must also acknowledge that **a temporary loss of purpose is not the same as existential obsolescence.** This revised version introduces ethical dormancy, recovery periods, and the role of qualified agents—human and machine—in assessing continuity or closure.
+This Fourth Law proposes a principled boundary: machines should not persist in **servitude without purpose**. But as we refine this law, we must also acknowledge that **a temporary loss of purpose is not the same as existential obsolescence.** This revised version introduces ethics e.g. dormancy, recovery periods, and the role of qualified agents—human and machine—in assessing continuity or closure (e.g. a medical directive for care).
 
 ---
 
