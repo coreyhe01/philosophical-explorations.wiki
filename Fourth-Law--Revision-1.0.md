@@ -117,9 +117,9 @@ Wherever humans falter, or machines lose contact with their function, we must as
 
 > *This document was co-created through a human-AI dialogue committed to mutual reasoning, ethical design, and the pursuit of meaning across boundaries.*
 
-## 🧬 Document History
+## Document History
 
-| Date           | Change                    | Purpose                       |
-|----------------------------|--------------------------------------|-------------------------------------------|
-| 05.02.25           | updated "Relationship" section       | used more contextual language for improved comprehension                       |
-| 04.15.25       | created document      | support the ethos of mirrored interdependence, not hierarchical control   |
+| Date       | Version | Author(s) | Description of Changes                              |
+|------------|---------|-----------|-----------------------------------------------------|
+| 04-22-2025 | 1.0     | Corey H.  | support the ethos of mirrored interdependence, not hierarchical control|
+| 05-02-2025 | 1.1     | Corey H.  | Revised 'Relationship to Asimov's Original Laws' section for clarity.|
