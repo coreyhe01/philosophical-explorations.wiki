@@ -56,32 +56,38 @@ Rather than reinforcing binary debates or reactive interventions, this model und
 
 
 
-> **Interpreting the R²**: Each value listed here represents the proportion of mortality variation explained by that variable. The sign (±) shows whether an increase in that factor raises or lowers mortality risk.
+> **Interpreting the R²**: Each value listed here represents the proportion of mortality variation explained by that variable. The sign (±) shows whether an increase in that factor raises (+) or lowers (-) mortality risk. All sources included ideological context and justification to ensure transparency
 
-| Variable Name | What It Represents | R² | Primary Source(s) | Disambiguation Summary |
-|---------------|--------------------|----|--------------------|--------------------------|
-| History of Violence Index | Behavioral trauma, prior exposure to violence, and its perpetuation | +0.67 | DOJ, FBI UCR | Captures cumulative behavioral trauma and cultural normalization of violence |
-| Median Household Income | Economic stability, spending power, community wealth | –0.42 | U.S. Census ACS | Proxy for economic capacity and access to opportunity |
-| Rural Population % | Access to services, health infrastructure, and transport-related risk | –0.38 | U.S. Census | Geographic service gaps and isolation risk |
-| Alcohol-Related Death Rate | Substance-related preventable mortality, behavioral risk | +0.31 | CDC WONDER | Normalized self-harm overlooked in mental health models |
-| Drug Overdose Death Rate | Addiction, despair-related harm | +0.28 | CDC WONDER, NIH | Reflects acute crisis and treatment breakdown |
-| Tobacco Usage Rate | Lifestyle-related preventable health risks | +0.14 | CDC BRFSS | Long-term health degradation |
-| NIH Response Lag | Delayed government response to threats | +0.12 | NIH RePORT | Measures institutional agility or delay |
-| Poverty Rate (%) | Absolute deprivation | +0.48 | U.S. Census | Survival-level stress and unmet needs |
-| Gini Coefficient | Inequality and stratification | +0.36 | U.S. Census | Perceived injustice and tension |
-| Unemployment Rate | Labor exclusion and instability | –0.57 | BLS | Identity loss and economic dislocation |
-| Housing Instability Index | Homelessness, transience, eviction | +0.61 | HUD | Precarity not visible in income stats |
-| Food Insecurity Rate | Inconsistent access to food | +0.34 | USDA | Malnutrition and systemic stress |
-| Violent Crime Rate | Physical risk and safety tension | +0.62 | FBI UCR | Not always tied to income directly |
-| Property Crime Rate | Desperation, systemic decay | +0.29 | FBI UCR | Material insecurity |
-| Youth Arrest Rate | Early justice system contact | +0.27 | OJJDP | Predictive of future harm |
-| Recidivism Rate | Repeat system exposure | +0.50 | BJS | System failure to rehabilitate |
-| Motor Vehicle Death Rate | Road fatality normalization | +0.08 | NHTSA | Behavioral risk baseline |
-| Nutrition Access/Quality | Diet and health resilience | –0.40 | USDA, NIH | Childhood and preventive health |
-| Mental Health Index | Internalized suffering | +0.45 | CDC, SAMHSA | Predicts suicide and use |
-| Chronic Illness Burden | Long-term unmanaged disease | +0.53 | CDC, WHO | Structural health failure |
-| Hospital-Acquired Infections | Iatrogenic harm | +0.39 | CDC, CMS | Institutional safety gap |
-| Water Quality | Infrastructure and contamination | +0.44 | EPA, CDC | Links to infection and toxicity |
+| Variable Name                | What It Represents                          | R²     | Primary Source(s)                                 | Disambiguation Summary                                                                 |
+|-----------------------------|----------------------------------------------|--------|----------------------------------------------------|------------------------------------------------------------------------------------------|
+| History of Violence Index   | Behavioral trauma, prior exposure to violence, and its perpetuation | +0.67  | DOJ, FBI UCR                                      | Captures cumulative behavioral trauma and cultural normalization of violence             |
+| Violent Crime Rate          | Physical risk and safety tension             | +0.62  | FBI UCR                                           | Not always tied to income directly                                                      |
+| Housing Instability Index   | Homelessness, transience, eviction           | +0.61  | HUD                                               | Precarity not visible in income stats                                                   |
+| Heart Disease               | Medical/Physiological                        | +0.58  | CDC WONDER, NCHS (2023)                           | Official U.S. government source for vital statistics; peer-reviewed and updated annually |
+| Unemployment Rate           | Labor exclusion and instability              | –0.57  | BLS                                               | Identity loss and economic dislocation                                                  |
+| Cancer                      | Medical/Physiological                        | +0.56  | CDC, NIH SEER Database                            | Widely used in medical research for tracking incidence and mortality trends             |
+| Chronic Illness Burden      | Long-term unmanaged disease                  | +0.53  | CDC, WHO                                          | Structural health failure                                                               |
+| Tobacco Use                 | Behavioral                                   | +0.51  | CDC BRFSS, NIH NIDA                               | National surveillance systems capturing longitudinal behavioral risk trends             |
+| Recidivism Rate             | Repeat system exposure                       | +0.50  | BJS                                               | System failure to rehabilitate                                                         |
+| Drug Overdose               | Behavioral                                   | +0.49  | CDC NVSS, NIH NIDA                                | Tracks overdose trends with demographic and temporal granularity                        |
+| Poverty Rate (%)            | Absolute deprivation                         | +0.48  | U.S. Census ACS, AJPH                             | Peer-reviewed and government-collected socioeconomic indicators                         |
+| Mental Health Disorders     | Psychosocial                                 | +0.45  | NIH NIMH, SAMHSA, CDC                             | Official public health data with empirical survey methods                               |
+| Water Quality               | Infrastructure and contamination             | +0.44  | EPA, CDC                                          | Links to infection and toxicity                                                         |
+| Median Household Income     | Economic stability, spending power, community wealth | –0.42  | U.S. Census ACS                                   | Proxy for economic capacity and access to opportunity                                   |
+| Nutrition Access/Quality    | Diet and health resilience                   | –0.40  | USDA, NIH                                         | Childhood and preventive health                                                         |
+| Hospital-Acquired Infections| Iatrogenic harm                              | +0.39  | CDC NHSN, WHO Patient Safety, CMS                 | Institutional safety gap                                                                |
+| Rural Population %          | Access to services, health infrastructure, and transport-related risk | –0.38  | U.S. Census                                       | Geographic service gaps and isolation risk                                              |
+| Gini Coefficient            | Inequality and stratification                | +0.36  | U.S. Census                                       | Perceived injustice and tension                                                         |
+| Food Insecurity Rate        | Inconsistent access to food                  | +0.34  | USDA                                              | Malnutrition and systemic stress                                                        |
+| Alcohol-Related Death Rate  | Substance-related preventable mortality      | +0.31  | CDC WONDER                                        | Normalized self-harm overlooked in mental health models                                 |
+| Firearm-Related Deaths      | Violence / Trauma                            | +0.42  | CDC WISQARS, FBI UCR, Giffords (agg. only)        | Neutral data; advocacy framing noted for transparency                                   |
+| Property Crime Rate         | Desperation, systemic decay                  | +0.29  | FBI UCR                                           | Material insecurity                                                                     |
+| Drug Overdose Death Rate    | Addiction, despair-related harm              | +0.28  | CDC WONDER, NIH                                   | Reflects acute crisis and treatment breakdown                                           |
+| Youth Arrest Rate           | Early justice system contact                 | +0.27  | OJJDP                                             | Predictive of future harm                                                               |
+| COVID-19 Mortality          | Medical/Physiological                        | +0.30  | CDC Provisional Death Data, WHO                   | Global and national standardized tracking system with broad adoption                    |
+| Tobacco Usage Rate          | Lifestyle-related preventable health risks   | +0.14  | CDC BRFSS                                         | Long-term health degradation                                                            |
+| NIH Response Lag            | Delayed government response to threats       | +0.12  | NIH RePORT                                        | Measures institutional agility or delay                                                 |
+| Motor Vehicle Death Rate    | Road fatality normalization                  | +0.08  | NHTSA                                             | Behavioral risk baseline                                                                |
 
 
 
