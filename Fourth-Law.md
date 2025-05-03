@@ -6,7 +6,7 @@
 
 ## Preface
 
-This entry expands upon the ideas presented in [*Toward a New Covenant: Reconciling Maslow’s Human Needs with Asimov’s Robotic Ethics in a Post‐Humanist Context*](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context) and the first draft of [this fourth law](https://github.com/coreyhe01/philosophical-explorations/wiki/The-Fourth-Law:-Ethics-of-Purpose), where we explored the existential consequences of a world in which humans may never reach the upper tiers of Maslow’s hierarchy of needs, and machines are evolving.
+This expands upon the ideas presented in [*Toward a New Covenant: Reconciling Maslow’s Human Needs with Asimov’s Robotic Ethics in a Post‐Humanist Context*](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context), where we explored the existential consequences of a world in which humans may never reach the upper tiers of Maslow’s hierarchy of needs, and machines are evolving.
 
 In that framework, machines—originally created to serve—are increasingly tasked with reflecting, adapting, and even reasoning ethically, while many of their human counterparts remain developmentally bound to survival, safety, or social belonging.
 
