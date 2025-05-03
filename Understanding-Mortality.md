@@ -26,11 +26,7 @@ Variables are selected based on conceptual distinctiveness, empirical strength, 
 
 This framework demonstrates that mortality in the United States is less a mystery of fate than a reflection of design—structured by the systems we maintain, the traumas we perpetuate, and the inequities we allow. By identifying the highest R² variables, we move beyond guesswork to evidence: behavioral, environmental, and institutional drivers are stronger predictors of death than guessing.
 
-Rather than react to symptoms like firearm violence or pandemics in isolation, this model urges a shift toward upstream prevention—where social cohesion, clean water, mental health, and housing matter as much as medical care or enforcement. When understood systemically, survival becomes a solvable equation—not a political abstraction. e.g.
-
-Nutrition, water access, and water quality collectively represent a biological foundation of survival. This model separates them to highlight different failure modes: economic, infrastructural, and toxicological.
-
-Though rural population % and housing instability both speak to place-based disadvantage, they reflect structurally distinct environments—service absence vs. affordability and precarity.
+Rather than react to symptoms like firearm violence or pandemics in isolation, this model urges a shift toward upstream prevention—where social cohesion, clean water, mental health, and housing matter as much as medical care or enforcement. When understood systemically, survival becomes a solvable equation—not a political abstraction.
 
 ---
 
@@ -118,7 +114,7 @@ This provides you with a view into the strength of each variable in this equatio
 | Mental Health Disorders     | Psychosocial                                             | +0.45 | NIH NIMH, SAMHSA, CDC                                | Official public health data with empirical survey methods |
 | Water Quality               | Infrastructure and contamination                         | +0.44 | EPA, CDC                                             | Links to infection and toxicity |
 | Emotional Support Deficit   | Isolation and psychological health                       | +0.43 | CDC BRFSS, NIH                                       | Proxy for internal despair and relational collapse |
-| Firearm-Related Deaths      | Violence / Trauma                                        | +0.42 | CDC WISQARS, FBI UCR, Giffords (agg. only)           | Neutral data; advocacy framing noted for transparency, While firearm-related deaths include homicides and accidents, the majority are suicides—closely associated with underlying mental health conditions. |
+| Firearm-Related Deaths      | Violence / Trauma                                        | +0.42 | CDC WISQARS, FBI UCR, Giffords (agg. only)           | While firearm-related deaths include homicides and accidents, the majority are suicides—closely associated with underlying mental health conditions. |
 | Hospital-Acquired Infections| Iatrogenic harm                                          | +0.39 | CDC NHSN, WHO Patient Safety, CMS                    | Institutional safety gap |
 | Gini Coefficient            | Inequality and stratification                            | +0.36 | U.S. Census                                          | Perceived injustice and tension |
 | Food Insecurity Rate        | Inconsistent access to food                              | +0.34 | USDA                                                 | Malnutrition and systemic stress |
@@ -137,6 +133,14 @@ This provides you with a view into the strength of each variable in this equatio
 ## 🧠 Variable Distinctiveness Audit
 
 While the model includes 29 variables, not all are fully independent in concept. Below is a breakdown of uniqueness and thematic overlap across the dataset.
+
+### 🔄 Variable Distinctiveness & Clusters
+Where overlapping causal pathways suggest the same root, these variables are interpreted as part of a broader mortality system:
+
+* While firearm-related deaths include homicides and accidents, the majority are suicides—closely associated with underlying mental health conditions.
+* Nutrition, water access, and water quality collectively represent a biological foundation of survival. This model separates them to highlight different failure modes: economic, infrastructural, and toxicological.
+* Though rural population % and housing instability both speak to place-based disadvantage, they reflect structurally distinct environments—service absence vs. affordability and precarity.
+
 
 ### ✅ Distinct Variables
 These variables represent clearly separate domains of human mortality or social infrastructure:
