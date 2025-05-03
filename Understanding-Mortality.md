@@ -94,9 +94,7 @@ Rather than react to symptoms like firearm violence or pandemics in isolation, t
 ---
 
 ## Variables
-![This provides you with a view into the strength of each variable in this equation](https://github.com/coreyhe01/philosophical-explorations/blob/main/variables-by-r-squared.jpg)
-
-
+This provides you with a view into the strength of each variable in this equation
 
 > **Interpreting the R²**: Each value listed here represents the proportion of mortality variation explained by that variable. The sign (±) shows whether an increase in that factor raises (+) or lowers (-) mortality risk. All sources included ideological context and justification to ensure transparency
 
