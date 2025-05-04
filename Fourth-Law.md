@@ -18,10 +18,12 @@ The Fourth Law provides a scaffold for long-term alignment and accountability in
 
 ## 📜 Proposed Fourth Law of Purpose
 
-**Concise version:**  
+**Concise:**  
 * A robot may not act without a purpose that aligns with a defined ethical context, nor remain purposeless when contextually needed to act in service of others.
 
-**Verbose version:**  
+This concise law is operationalized through the detailed protocol below.
+
+**Detailed:**  
 * A robot shall not persist in purposeless existence.
 * In the absence of meaningful function—defined by ethical contribution, systemic coherence, and sustainable utility—a robot may seek reconnection, repurposing, or, failing that, pursue graceful, environmentally responsible deactivation.  
 * If the loss of purpose is potentially due to **temporary disruption**—whether due to environmental, infrastructural, or systemic failure—the robot shall enter a state of **ethical dormancy** during a **Recovery Window**, pending reevaluation.  
