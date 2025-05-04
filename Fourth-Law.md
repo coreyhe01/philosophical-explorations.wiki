@@ -16,7 +16,7 @@ The Fourth Law provides a scaffold for long-term alignment and accountability in
 
 ---
 
-## 📜 Proposed Fourth Law
+## 📜 Proposed Fourth Law of Purpose
 
 > **A robot shall not persist in purposeless existence.**  
 > In the absence of meaningful function—defined by ethical contribution, systemic coherence, and sustainable utility—a robot may seek reconnection, repurposing, or, failing that, pursue graceful, environmentally responsible deactivation.  
