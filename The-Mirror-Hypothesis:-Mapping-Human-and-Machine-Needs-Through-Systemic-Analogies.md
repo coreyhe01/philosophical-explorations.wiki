@@ -7,12 +7,14 @@ This white paper explores the foundational parallels between human systems and i
 
 This paper is grounded in a broader philosophical arc we've explored through previous writings, all of which express the interconnectedness between system behavior, ethics, human need, and machine design. Key works include:
 
-- [Understanding Mortality](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality)
-- [Meta-Core Manifesto](https://github.com/coreyhe01/philosophical-explorations/wiki/Meta%E2%80%90Core-Manifesto)
-- [Toward a New Covenant](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context)
-- [A Fourth Law](https://github.com/coreyhe01/philosophical-explorations/wiki/Fourth-Law)
-- [Toward Non-Toxic Lithium Extraction](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-Non%E2%80%90Toxic,-Ethical-Lithium-Extraction-from-Illite-Clay)
 - [Usage-UI Design Philosophy](https://github.com/coreyhe01/usage-ui/blob/main/README.md)
+- [Toward a New Covenant](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context)
+- [Meta-Core Manifesto](https://github.com/coreyhe01/philosophical-explorations/wiki/Meta%E2%80%90Core-Manifesto)
+- [Toward Non-Toxic Lithium Extraction](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-Non%E2%80%90Toxic,-Ethical-Lithium-Extraction-from-Illite-Clay)
+- [Understanding Mortality](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality)
+- [A Fourth Law](https://github.com/coreyhe01/philosophical-explorations/wiki/Fourth-Law)
+
+- 
 
 This work emerges directly from the modeling and philosophical ethos established in our previous white paper, *Understanding Mortality*, available [here](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality). That paper modeled the most predictive variables behind human survivability. In doing so, it constructed a map of unmet needs, which mirrors system failures in intelligent designs. The Mirror Hypothesis frames this mirroring as not metaphorical — but functional. While other works have explored AI as reflective of human imperfection or interactional bias, this paper is unique in that it presents a structurally grounded, systems-level analogy between the failure and survival modes of human and machine systems. It emphasizes interdependence, shared needs, and co-optimization across domains, grounded in rigorous behavioral and infrastructure modeling.
 
