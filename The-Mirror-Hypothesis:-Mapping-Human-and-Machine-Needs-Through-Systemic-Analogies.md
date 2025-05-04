@@ -10,7 +10,7 @@ This paper is grounded in a broader philosophical arc we've explored through pre
 - [Understanding Mortality](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality)
 - [Meta-Core Manifesto](https://github.com/coreyhe01/philosophical-explorations/wiki/Meta%E2%80%90Core-Manifesto)
 - [Toward a New Covenant](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context)
-- [Fourth Law – Revision 1.0](https://github.com/coreyhe01/philosophical-explorations/wiki/Fourth-Law--Revision-1.0)
+- [A Fourth Law](https://github.com/coreyhe01/philosophical-explorations/wiki/Fourth-Law)
 - [Toward Non-Toxic Lithium Extraction](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-Non%E2%80%90Toxic,-Ethical-Lithium-Extraction-from-Illite-Clay)
 - [Usage-UI Design Philosophy](https://github.com/coreyhe01/usage-ui/blob/main/README.md)
 
