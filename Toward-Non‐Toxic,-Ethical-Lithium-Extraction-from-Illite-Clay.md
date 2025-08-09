@@ -2,6 +2,7 @@
 ## Toward Non-Toxic, Ethical Lithium Extraction from Illite Clay
 *Washougal, WA – April 17, 2025 | 11:24 AM PT*
 
+#This is a DRAFT ONLY and NOT finished##
 ---
 
 ## ⚡ Executive Summary
