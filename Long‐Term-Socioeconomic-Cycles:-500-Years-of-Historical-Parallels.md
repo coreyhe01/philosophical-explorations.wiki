@@ -1,6 +1,5 @@
 # Long-Term Socioeconomic Cycles: 500 Years of Historical Parallels
 
-*This analysis examines five centuries of socio-political-economic cycles to contextualize the present U.S. trajectory. It integrates systemic (macro) and sector-specific (micro) factors, with attention to inflection points in governance, market stability, and demographics.*
 
 ## Analysis
 
