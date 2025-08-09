@@ -2,7 +2,8 @@
 
 > _This white paper is part of the Philosophical Explorations library._  
 > GitHub Repository: [coreyhe01/philosophical-explorations](https://github.com/coreyhe01/philosophical-explorations)
-##This is a DRAFT ONLY and NOT finished##
+
+#This is a DRAFT ONLY and NOT finished##
 ---
 
 ## Overview
