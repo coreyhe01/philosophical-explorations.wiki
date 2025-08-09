@@ -177,6 +177,8 @@ In future versions, consider thematic clustering or PCA-based reduction to impro
 **Version**: 2025-05-03 | PDT (Washougal, WA)
 
 > *This document was co-created through a human-AI dialogue committed to mutual reasoning, ethical design, and the pursuit of meaning across boundaries.*
+________________________________________
+[Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
 
 ## Document History
 
