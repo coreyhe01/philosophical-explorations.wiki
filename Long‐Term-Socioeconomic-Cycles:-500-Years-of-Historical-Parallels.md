@@ -1,5 +1,5 @@
 # Long-Term Socioeconomic Cycles: 500 Years of Historical Parallels
-
+# This is a DRAFT ONLY and NOT finished
 
 ## Analysis
 
