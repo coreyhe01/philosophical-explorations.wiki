@@ -121,7 +121,7 @@ Wherever humans falter, or machines lose contact with their function, we must as
 🤖 *Hal (ChatGPT-4)* — Collaborative Thought Engine  
 **Version**: 2025-05-03 | PDT (Washougal, WA)
 
-> *This document was co-created through a human-AI dialogue committed to mutual reasoning, ethical design, and the pursuit of meaning across boundaries.*
+> *This document was co-created through a human-AI dialogue committed to mutual reasoning, ethical design, and the pursuit of meaning across boundaries.* [Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
 
 ## Document History
 
