@@ -1,9 +1,16 @@
 - [README](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
-- [A Behavioral Econometric Framework for Understanding Mortality and Misplaced Priorities](https://github.com/coreyhe01/philosophical-explorations/wiki/A-Behavioral-Econometric-Framework-for-Understanding-Mortality-and-Misplaced-Priorities)
-- [Toward a New Covenant](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context)
-- [Meta‐Core Manifesto](https://github.com/coreyhe01/philosophical-explorations/wiki/Meta%E2%80%90Core-Manifesto)
-- [Toward Non‐Toxic, Ethical Lithium Extraction from Illite Clay](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-Non%E2%80%90Toxic,-Ethical-Lithium-Extraction-from-Illite-Clay)
-- [The Mirror Hypothesis: Mapping Human and Machine Needs Through Systemic Analogies](https://github.com/coreyhe01/philosophical-explorations/wiki/The-Mirror-Hypothesis:-Mapping-Human-and-Machine-Needs-Through-Systemic-Analogies)
-- [A Fourth Law](https://github.com/coreyhe01/philosophical-explorations/wiki/Fourth-Law)
-- [Understanding Mortality](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality)
-- [Long‐Term Socioeconomic Cycles: 500 Years of Historical Parallels](https://github.com/coreyhe01/philosophical-explorations/wiki/Long%E2%80%90Term-Socioeconomic-Cycles:-500-Years-of-Historical-Parallels)
+
+- **Core Analyses**
+  - [A Behavioral Econometric Framework for Understanding Mortality and Misplaced Priorities](https://github.com/coreyhe01/philosophical-explorations/wiki/A-Behavioral-Econometric-Framework-for-Understanding-Mortality-and-Misplaced-Priorities)
+  - [Understanding Mortality](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality)
+
+- **Conceptual Frameworks**
+  - [Toward a New Covenant: Reconciling Maslow’s Human Needs with Asimov’s Robotic Ethics in a Post-Humanist Context](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context)
+  - [Meta‐Core Manifesto](https://github.com/coreyhe01/philosophical-explorations/wiki/Meta%E2%80%90Core-Manifesto)
+  - [The Mirror Hypothesis: Mapping Human and Machine Needs Through Systemic Analogies](https://github.com/coreyhe01/philosophical-explorations/wiki/The-Mirror-Hypothesis:-Mapping-Human-and-Machine-Needs-Through-Systemic-Analogies)
+  - [A Fourth Law](https://github.com/coreyhe01/philosophical-explorations/wiki/Fourth-Law)
+
+- **Applied Studies**
+  - [Toward Non‐Toxic, Ethical Lithium Extraction from Illite Clay](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-Non%E2%80%90Toxic,-Ethical-Lithium-Extraction-from-Illite-Clay)
+  - [Long‐Term Socioeconomic Cycles: 500 Years of Historical Parallels](https://github.com/coreyhe01/philosophical-explorations/wiki/Long%E2%80%90Term-Socioeconomic-Cycles:-500-Years-of-Historical-Parallels)
+
