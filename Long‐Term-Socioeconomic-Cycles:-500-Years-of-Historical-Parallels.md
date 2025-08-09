@@ -58,11 +58,11 @@ Treat them as directional indicators with uncertainty from policy shifts, tech s
 
 ## Probability Assessment Methodology
 
-- **Historical Analogue Weighting** — Recurrence and strength of similar conditions across multiple cycles  
-- **Macroeconomic Alignment** — Inflation, GDP growth, interest rates, inequality, capital flows vs. historical baselines  
-- **Demographic Trends** — Resident population, migration, age structure (Census data)  
-- **Institutional Stability** — Independence/continuity of fiscal, monetary, judicial, and administrative systems  
-- **Geopolitical Risk** — Trade stability, conflict probability, supply-chain resilience
+- **Historical Analogue Weighting** - Recurrence and strength of similar conditions across multiple cycles  
+- **Macroeconomic Alignment** - Inflation, GDP growth, interest rates, inequality, capital flows vs. historical baselines  
+- **Demographic Trends** - Resident population, migration, age structure (Census data)  
+- **Institutional Stability** - Independence/continuity of fiscal, monetary, judicial, and administrative systems  
+- **Geopolitical Risk** - Trade stability, conflict probability, supply-chain resilience
 
 ## Sources
 
@@ -78,6 +78,8 @@ Treat them as directional indicators with uncertainty from policy shifts, tech s
 - BankingDive (2023–2025). Policy and regulatory reporting.  
 - Associated Press; CBS News (2023–2025). National and financial news coverage.
 
-## Copyright
+*© 2025 Corey Heermann. All rights reserved. This analysis is an original work developed with AI-assisted research and synthesis tools. No part may be reproduced without written permission.*
+[Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
 
-© 2025 Corey Heermann. All rights reserved. This analysis is an original work developed with AI-assisted research and synthesis tools. No part of this publication may be reproduced, stored, or transmitted without written permission from the author. It was co-created through a human-AI dialogue committed to mutual reasoning, ethical design, and the pursuit of meaning across boundaries.* [Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
+*Last updated: August 9, 2025*
+
