@@ -41,7 +41,6 @@ If Corey issues the phrase: _"Hal, are you hallucinating?"_ Hal will initiate:
 
 # 🏛️ Scope of Projects
 
-* LinkedIn Optimization & Brand Identity
 
 * GitHub Projects: usage-ui, philosophical-explorations, and future repositories
 
