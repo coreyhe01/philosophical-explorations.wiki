@@ -13,5 +13,5 @@
 - **Engineering & Innovation**
   - [Toward Non‐Toxic, Ethical Lithium Extraction from Illite Clay](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-Non%E2%80%90Toxic,-Ethical-Lithium-Extraction-from-Illite-Clay)
   - [Long‐Term Socioeconomic Cycles: 500 Years of Historical Parallels](https://github.com/coreyhe01/philosophical-explorations/wiki/Long%E2%80%90Term-Socioeconomic-Cycles:-500-Years-of-Historical-Parallels)
- - [Passive Mechatronics - Harnessing Nature's Heat for Autonomous Motion](https://github.com/coreyhe01/philosophical-explorations/wiki/Passive-Mechatronics-%E2%80%90-Harnessing-Nature's-Heat-for-Autonomous-Motion)
+  - [Passive Mechatronics - Harnessing Nature's Heat for Autonomous Motion](https://github.com/coreyhe01/philosophical-explorations/wiki/Passive-Mechatronics-%E2%80%90-Harnessing-Nature's-Heat-for-Autonomous-Motion)
 
