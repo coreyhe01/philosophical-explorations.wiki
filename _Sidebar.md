@@ -15,3 +15,6 @@
   - [Long‐Term Socioeconomic Cycles: 500 Years of Historical Parallels](https://github.com/coreyhe01/philosophical-explorations/wiki/Long%E2%80%90Term-Socioeconomic-Cycles:-500-Years-of-Historical-Parallels)
   - [Passive Mechatronics - Harnessing Nature's Heat for Autonomous Motion](https://github.com/coreyhe01/philosophical-explorations/wiki/Passive-Mechatronics-%E2%80%90-Harnessing-Nature's-Heat-for-Autonomous-Motion)
 
+- **Software Tools & Interfaces**
+- [Usage UI v1.1 prototype](https://github.com/coreyhe01/usage-ui/blob/main/README.md) that lead to a [ChatGPT4.o Feature Request](https://github.com/coreyhe01/usage-ui/blob/main/Feature%20Request-Session%20Duration%20and%20API%20Tracking%20in%20ChatGPT.png)
+
