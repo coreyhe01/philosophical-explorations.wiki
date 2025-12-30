@@ -1,5 +1,7 @@
 # Sunriver Short-Term Rental Conversion
 **Capital Reallocation, Infrastructure Modernization, Revenue Enablement**
+## Rent Now
+* [Quelah Retreat in Sunriver](https://bookvrc.com/vacation-rentals/quelah-retreat-in-sunriver)
 ## Summary
 Converted a legacy single-family residential home in Sunriver, Oregon into a hospitality-grade short-term rental through a 1031 exchange and targeted infrastructure modernization. The conversion removed operational ceilings across cooling, air quality, hot water delivery, connectivity, spatial capacity, and winter resilience. Delivered whole-home central air conditioning where none existed, expanded hot water capacity to support 10-guest occupancy, modernized utilities and network infrastructure, and activated the property as an income-producing asset within approximately 30 days of acquisition. The result repositioned a 3,917 square foot Sunriver home into a year-round rental achieving early positive guest ratings and designed for sustained revenue durability.
 ## Transaction Context
