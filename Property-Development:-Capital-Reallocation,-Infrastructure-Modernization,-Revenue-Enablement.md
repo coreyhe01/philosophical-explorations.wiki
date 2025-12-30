@@ -14,7 +14,7 @@ Converted a legacy single-family residential home in Sunriver, Oregon into a hos
 * Permitted occupancy of 10 guests
 * Cul-de-sac location in Sunriver, Oregon
 ## Conversion Objective
-Reposition a residential home into a hospitality-grade short-term rental capable of full occupancy, smoke-season operation, and year-round demand by eliminating infrastructure bottlenecks affecting capacity, comfort, and operational reliability.
+Reposition a residential home into a hospitality-grade short-term rental capable of full occupancy, and year-round demand by eliminating infrastructure bottlenecks affecting capacity, comfort, and operational reliability.
 ## Quantifiable Impact Summary
 ### Capacity and Occupancy Enablement
 * Supported 10-guest permitted occupancy across 3,917 square feet
