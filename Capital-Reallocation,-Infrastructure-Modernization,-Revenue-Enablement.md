@@ -8,7 +8,7 @@ Converted a legacy single-family residential home in Sunriver, Oregon into a hos
 **May–July 2025**
 * Completed sale of a custom-built short-term rental in Suncadia, Washington in May 2025 for 1.6M
 * Executed a 1031 property exchange and acquired a residential property in Sunriver, Oregon in June 2025
-* Capital redeployed into a high-demand leisure market with year-round recreation and established short-term rental demand
+* Capital redeployed into a high-demand leisure market with year-round recreation in an established recreation location.
 ## Asset Profile
 * 3,917 square feet
 * 4 bedrooms
