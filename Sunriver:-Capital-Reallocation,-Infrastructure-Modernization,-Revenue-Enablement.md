@@ -3,12 +3,10 @@
 ## Summary
 Converted a legacy single-family residential home in Sunriver, Oregon into a **hospitality-grade short-term rental** through a 1031 exchange and targeted infrastructure modernization. The conversion removed operational ceilings across cooling, air quality, hot water delivery, connectivity, spatial capacity, and winter resilience. Delivered whole-home central air conditioning where none existed, expanded hot water capacity to support 10-guest occupancy, modernized utilities and network infrastructure, and activated the property as an income-producing asset within approximately 30 days of acquisition. The result repositioned a 3,917 square foot Sunriver home into a smoke-season-capable, year-round rental achieving early positive guest ratings and designed for sustained revenue durability.
 ## Marketing and Distribution
-* **Listing Headline:**
-  *New Hot Tub • Bonus Room • Game Tables • 4 Bedrooms • 10 SHARC Passes • Central AC*
-* **Direct Booking Link:**
-  **Rent Now:** [https://bookvrc.com/vacation-rentals/quelah-retreat-in-sunriver](https://bookvrc.com/vacation-rentals/quelah-retreat-in-sunriver)
-  **See Sunriver:** [https://visitcentraloregon.com/cities/sunriver/](https://visitcentraloregon.com/cities/sunriver/)
-* The rental is positioned as a premium Sunriver rental differentiated by new air conditioning, smoke-season usability, hot tub, flexible sleeping capacity, modern entertainment, fastest internet in the neighborhood, and family-oriented amenities
+* **Listing Headline:** New on the Market. High-speed Internet • Hot Tub • Bonus Room • Game Tables • 4 Bedrooms • 10 SHARC Passes • Central AC*
+* [**Rent Now**](https://bookvrc.com/vacation-rentals/quelah-retreat-in-sunriver)
+* [**See Sunriver**](https://visitcentraloregon.com/cities/sunriver/)
+The rental is positioned as a premium Sunriver rental differentiated by new air conditioning, smoke-season usability, hot tub, flexible sleeping capacity, modern entertainment, fastest internet in the neighborhood, and family-oriented amenities
 ## Transaction Context
 **May–July 2025**
 * Completed sale of a custom-built short-term rental in Suncadia, Washington in May 2025 for **$1.6M**
