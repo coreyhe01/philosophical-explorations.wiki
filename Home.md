@@ -1,4 +1,10 @@
 # Welcome to the philosophical-explorations wiki!
+A body of work grounded in a simple standard: good ideas are only meaningful when well executed.
+
+# Purpose
+Document thought experiments and frameworks bridging human motivation and machine ethics.
+Initiate open dialogue on coexistence, mutual growth, and the design of moral architectures.
+Serve as a living reference for those interested in AI philosophy, governance, and meaning-making.
 ## Please [Readme](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
 
 ## Core Analyses
