@@ -3,6 +3,7 @@
 - **Core Analyses**
   - [A Behavioral Econometric Framework for Understanding Mortality and Misplaced Priorities](https://github.com/coreyhe01/philosophical-explorations/wiki/A-Behavioral-Econometric-Framework-for-Understanding-Mortality-and-Misplaced-Priorities)
   - [Understanding Mortality](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality)
+  - [Get Some Sleep]()
 
 - **Conceptual Frameworks**
   - [Toward a New Covenant: Reconciling Maslow’s Human Needs with Asimov’s Robotic Ethics in a Post-Humanist Context](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-a-New-Covenant:-Reconciling-Maslow%E2%80%99s-Human-Needs-with-Asimov%E2%80%99s-Robotic-Ethics-in-a-Post%E2%80%90Humanist-Context)
