@@ -18,6 +18,7 @@
 
 - **Property Development & Management**
   - [Sunriver Short-Term Rental Conversation](https://github.com/coreyhe01/philosophical-explorations/wiki/Sunriver:-Capital-Reallocation,-Infrastructure-Modernization,-Revenue-Enablement#sunriver-short-term-rental-conversion)
+  - [Residential Efficiency Gain: HVAC](https://github.com/coreyhe01/philosophical-explorations/wiki/Residential-Efficiency-Gain-%E2%80%90-HVAC)
 
 - **Software Tools & Interfaces**
   - [Usage UI v1.1 prototype](https://github.com/coreyhe01/usage-ui/blob/main/README.md) that lead to a [ChatGPT4.o Feature Request](https://github.com/coreyhe01/usage-ui/blob/main/Feature%20Request-Session%20Duration%20and%20API%20Tracking%20in%20ChatGPT.png)
