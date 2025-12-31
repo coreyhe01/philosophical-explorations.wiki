@@ -91,7 +91,7 @@ Media reporting (e.g., Fox News, 2025) reflects growing public awareness of tren
 **Duloxetine note:** Cognitively safer than TCAs/paroxetine but may cause urinary retention, pelvic floor hypertonicity, and sexual dysfunction in **both men and women**. Use conditionally.
 ## 7. Conclusions and Recommendations
 Anticholinergic burden is a **modifiable public health risk**. Earlier awareness, medication review, and safer alternatives can reduce cognitive decline at population scale. Addressing socioeconomic stressors and improving access to mental health and sleep care are essential to breaking the medication–cognition feedback loop.
-## References (Selected)
+## References
 - NIH / Alzheimer’s Association
 - JAMA Internal Medicine
 - JAMDA
