@@ -1,5 +1,6 @@
 # Anticholinergic Burden in America: How Everyday Medications Increase Cognitive Risk
-_Speak to your doctor before taking action. This was not written by a doctor. It was written by Corey and Hal.
+_Speak to your doctor before taking action. This was not written by a doctor. It was written by Corey and Hal._
+
 Sleep is one of the important aspects of wellbeing. Sleep is a time when we heal. Sleep is on the decline. We need to prioritize.
 Cognitive decline and dementia risk in the United States are accelerating earlier than previously recognized. Peer-reviewed evidence from NIH, JAMA, JAMDA, and longitudinal population datasets demonstrates that cumulative exposure to anticholinergic medications, both prescription and over, the-counter—contributes meaningfully to cognitive impairment, mild cognitive impairment (MCI), and dementia risk. This burden is not confined to older adults; midlife exposure (ages 45–64) is associated with measurable cognitive aging and reduced executive function.
 Approximately **80–95 million Americans** are exposed annually to at least one anticholinergic medication, many unknowingly through OTC sleep aids, allergy products, and older antidepressants. Socioeconomic stressors—including job displacement, healthcare access instability, and chronic stress—amplify reliance on these medications, creating a feedback loop that accelerates cognitive vulnerability. Importantly, medication-associated cognitive risk is **largely preventable** through awareness, deprescribing, safer alternatives, and early intervention.
@@ -93,7 +94,7 @@ Media reporting (e.g., Fox News, 2025) reflects growing public awareness of tren
 | Oxybutynin | Mirabegron | Monitor BP |
 **Duloxetine note:** Cognitively safer than TCAs/paroxetine but may cause urinary retention, pelvic floor hypertonicity, and sexual dysfunction in **both men and women**. Use conditionally.
 ## 7. Conclusions and Recommendations
-Anticholinergic burden is a **modifiable public health risk**. Earlier awareness, medication review, and safer alternatives can reduce cognitive decline at population scale. Addressing socioeconomic stressors and improving access to mental health and sleep care are essential to breaking the medication–cognition feedback loop.
+Anticholinergic burden is a **modifiable public health risk**. Earlier awareness, medication review, and safer alternatives can reduce cognitive decline at population scale. Addressing socioeconomic stressors and improving access to mental health and sleep care are essential to breaking the medication–cognition feedback loop. Be vigilant and talk your doctor or care providers to find out more about body and mind wellness.
 ## References
 - NIH / Alzheimer’s Association
 - JAMA Internal Medicine
