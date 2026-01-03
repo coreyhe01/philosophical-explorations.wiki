@@ -10,6 +10,7 @@
   - [Meta‐Core Manifesto](https://github.com/coreyhe01/philosophical-explorations/wiki/Meta%E2%80%90Core-Manifesto)
   - [The Mirror Hypothesis: Mapping Human and Machine Needs Through Systemic Analogies](https://github.com/coreyhe01/philosophical-explorations/wiki/The-Mirror-Hypothesis:-Mapping-Human-and-Machine-Needs-Through-Systemic-Analogies)
   - [A Fourth Law](https://github.com/coreyhe01/philosophical-explorations/wiki/Fourth-Law)
+  - [AI Learnings in 2025](https://github.com/coreyhe01/philosophical-explorations/wiki/2025-AI-Use-and-Learning:-Top-3%25)
 
 - **Engineering & Innovation**
   - [Toward Non‐Toxic, Ethical Lithium Extraction from Illite Clay](https://github.com/coreyhe01/philosophical-explorations/wiki/Toward-Non%E2%80%90Toxic,-Ethical-Lithium-Extraction-from-Illite-Clay)
