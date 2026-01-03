@@ -1,6 +1,4 @@
 # ChatGPT 2025: Cognitive Augmentation, Systems Thinking, Results
-_ChatGPT does not afford APIs to get to this data, so I used ChatGPT's annual report of my use to create this._
-
 ## What
 Used ChatGPT as a continuous cognitive workspace throughout 2025 to support structured reasoning, technical decision-making, writing, analysis, and systems design across professional, financial, and philosophical domains.
 ## How
@@ -15,12 +13,11 @@ Used ChatGPT as a continuous cognitive workspace throughout 2025 to support stru
   - A graduate-level independent study  
   - Sustained part-time R&D over a full year
 - Enabled faster synthesis, reduced context-switching, and increased throughput on complex, multi-domain problem solving.
-## Visual Summary
-**Core Metrics**
+## Core Metrics
 - 500 Chats  
 - 9,013 Messages  
 - Top 3% Usage  
-- 350–500 Estimated Hours  
-<img width="754" height="974" alt="2025_ChatGPT_DataSummary" src="https://github.com/user-attachments/assets/db26c65d-8541-4911-9148-e10a814b5e27" />
+- 350–500 Estimated Hours
+<img width="754" height="974" alt="2025_ChatGPT_DataSummary" src="https://github.com/user-attachments/assets/52aac1a6-87ac-48e4-9c61-ecd08e39410a" />
 
-_Footer note_: Hours are estimates based on conservative interaction-time modeling; exact session duration is not exposed by the platform.
+_Note: Hours are estimates based on conservative interaction-time modeling and the report provided to me. Exacting data is not exposed by the platform via APIs._
