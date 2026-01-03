@@ -22,4 +22,4 @@ This framing emphasizes **engagement depth and cognitive throughput**, not merel
 ## Visual Summary
 <img width="754" height="974" alt="2025_ChatGPT_DataSummary" src="https://github.com/user-attachments/assets/751d7f45-f31c-4bbd-b400-1dafc92cd6f2" />
 
-> **Figure:** 2025 ChatGPT usage metrics — 500 chats • 9,013 messages • Top 3% usage • Estimated 350–500 hours of active engagement.
+**Figure:** 2025 ChatGPT usage metrics — 500 chats • 9,013 messages • Top 3% usage • Estimated 350–500 hours of active engagement.
