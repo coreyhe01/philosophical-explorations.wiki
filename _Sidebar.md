@@ -1,7 +1,6 @@
 - [README](https://github.com/coreyhe01/philosophical-explorations/blob/main/README.md)
 
 - **Core Analyses**
-  - [A Behavioral Econometric Framework for Understanding Mortality and Misplaced Priorities](https://github.com/coreyhe01/philosophical-explorations/wiki/A-Behavioral-Econometric-Framework-for-Understanding-Mortality-and-Misplaced-Priorities)
   - [Understanding Mortality](https://github.com/coreyhe01/philosophical-explorations/wiki/Understanding-Mortality)
   - [Get Some Sleep](https://github.com/coreyhe01/philosophical-explorations/wiki/Get-Some-Sleep)
 
