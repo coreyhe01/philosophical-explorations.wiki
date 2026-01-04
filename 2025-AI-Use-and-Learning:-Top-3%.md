@@ -6,7 +6,7 @@ This reflects sustained, analytical use over the full calendar year, supporting 
 Use patterns in 2025 show:
 - **Iterative Dialogue at Scale:** 9,013 messages exchanged across 500 distinct chats, demonstrating sustained back-and-forth engagement rather than ephemeral questions with one-off replies.
 - **Long-Form Reasoning Emphasis:** 13.77K em-dashes exchanged, a proxy for extended thread structures and multi-segment response synthesis.
-- **Text-First, Signal-Driven Workflow:** Only 48 images generated — usage prioritized structured dialogue and reasoning over graphical explorations.
+- **Text-First, Signal-Driven Workflow:** Only 48 images generated, usage prioritized structured dialogue and reasoning over graphical explorations.
 - **Sustained Engagement Across the Year:** Chats and message volume are distributed over the full calendar, with peak intensity aligned to decision and project inflection points.
 ## Impact
 ### Engagement Tier
@@ -18,6 +18,7 @@ Although exact session durations are not exposed by the platform, a **conservati
     - ~9–12 full-time workweeks
     - A graduate-level independent study
     - Sustained part-time R&D over a full year
+
 This framing emphasizes **engagement depth and cognitive throughput**, not merely login counts or page views.
 ## Visual Summary
 <img width="754" height="974" alt="2025_ChatGPT_DataSummary" src="https://github.com/user-attachments/assets/751d7f45-f31c-4bbd-b400-1dafc92cd6f2" />
