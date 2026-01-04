@@ -1,10 +1,5 @@
 ## Modeling Root Causes Systemically
 
-> *This white paper is part of the Philosophical Explorations library.*  
-> GitHub Repository: [coreyhe01/philosophical-explorations](https://github.com/coreyhe01/philosophical-explorations)
-
----
-
 ## Overview
 
 This paper applies an econometric lens to examine the leading causes of mortality in the United States. Drawing from national-level datasets—including those from the CDC, NIH, EPA, HUD, DOJ, and others—we present a holistic framework based on the highest R² variables available across structural, behavioral, environmental, and institutional domains. 
